@@ -90,6 +90,13 @@ flowchart LR
 
 <div align="center">
   <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bbylw/bbylw/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bbylw/bbylw/output/github-contribution-grid-snake.svg" />
+      <img width="97%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/bbylw/bbylw/output/github-contribution-grid-snake-dark.svg" />
+    </picture>
+  </p>
+  <p>
     <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bbylw&theme=tokyonight" alt="Profile Contribution Summary" />
   </p>
   <p>
