@@ -6,25 +6,25 @@
 
 <br/>
 
-<!-- 顶部个人状态标签 --> <img src="https://img.shields.io/badge/Paradigm-Vibe_Coding_%E2%9C%A8-6366f1?style=flat-square&logo=sparkfun&logoColor=white" alt="Vibe Coding" /> <img src="https://img.shields.io/badge/Stage-AI--Native_Beginner_%F0%9F%8C%B1-8b5cf6?style=flat-square&logo=seedling&logoColor=white" alt="Beginner" /> <img src="https://img.shields.io/badge/Workflow-Human_Intuition_%2B_AI_Engine-0ea5e9?style=flat-square&logo=openai&logoColor=white" alt="AI Workflow" /> <img src="https://komarev.com/ghpvc/?username=bbylw&color=ec4899&style=flat-square&label=Profile+Views" alt="Profile Views" />
+<!-- 顶部个人状态标签 --> <img src="https://img.shields.io/badge/Paradigm-Vibe_Coding\_%E2%9C%A8-6366f1?style=flat-square&logo=sparkfun&logoColor=white" alt="Vibe Coding" /> <img src="https://img.shields.io/badge/Stage-AI--Native_Beginner\_%F0%9F%8C%B1-8b5cf6?style=flat-square&logo=seedling&logoColor=white" alt="Beginner" /> <img src="https://img.shields.io/badge/Workflow-Human_Intuition\_%2B_AI_Engine-0ea5e9?style=flat-square&logo=openai&logoColor=white" alt="AI Workflow" /> <img src="https://komarev.com/ghpvc/?username=bbylw&color=ec4899&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
 
 <br/>
 
-👋 About Me / 关于我
+## 👋 About Me / 关于我
 
-<!-- 2x2 Bento 对称式网格布局：解决左右高度失衡、文字墙拥挤与代码块缩进丢失问题 --> <table width="100%"> <tr> <td width="52%" valign="top"> <p> <img src="https://img.shields.io/badge/EN-English_Bio-6366f1?style=flat-square" alt="EN" /><br/> Hi there! I'm <b>bbylw</b> — a coding beginner proudly embracing the <b>AI-Native</b> era from day one. Skipping endless tutorial hell, I leap straight into creation via <b>Vibe Coding</b>: treating AI as my 24/7 pair-programming architect to ship tangible projects first, then reverse-engineering the computer science fundamentals along the way. Every bug squashed and prompt refined is my stepping stone from <code>0</code> to <code>1</code>. </p> <p> <img src="https://img.shields.io/badge/ZH-中文自述-8b5cf6?style=flat-square" alt="ZH" /><br/> 大家好！我是 <b>bbylw</b>，一名生于 AI 时代的编程小白，也是纯粹的 <b>Vibe Coding</b> 实战派。相比于按部就班死磕枯燥语法，我更倾向于以“创造者”视角直接切入实战——借力 AI 将脑海中的灵感快速转化为可运行项目，并在高频协作与追问中，反向拆解底层语法、问题排查与多技术栈协同逻辑，在每一次构建与重构中完成从“跑通代码”到“理解原理”的进化。 </p> </td> <td width="48%" valign="top"> <p> <img src="https://img.shields.io/badge/TS-bbylw.profile.ts-0ea5e9?style=flat-square&logo=typescript&logoColor=white" alt="TS Profile" /> </p> <pre lang="typescript"><code>const bbylw = { id: "bbylw", status: "AI-Native Beginner / 编程小白 🌱", paradigm: "Vibe Coding + AI Pair Architect", learningLoop: [ "01. Spark Idea & Vibe Code Prototype", "02. Break Things & Debug with AI", "03. Reverse-Engineer Fundamentals", "04. Refactor & Level Up Daily" ], decoding: [ "TypeScript & JavaScript Core", "React Native & Expo Cross-Platform", "SQL & NoSQL Database Logic" ], motto: "Start with the vibe, master the code. 🚀" } as const;</code></pre> </td> </tr> <tr> <td width="52%" valign="top"> <p> <b>💡 Core Vibe / 核心探索方向</b><br/><br/> <img src="https://img.shields.io/badge/Vibe_Coding-6366f1?style=flat-square" alt="Vibe Coding" /> <img src="https://img.shields.io/badge/Learning_by_Building-8b5cf6?style=flat-square" alt="Learning by Building" /> <img src="https://img.shields.io/badge/AI_Debugging-0ea5e9?style=flat-square" alt="AI Debugging" /> <img src="https://img.shields.io/badge/Tech_Orchestration-10b981?style=flat-square" alt="Tech Orchestration" /><br/> <sub>以真实项目驱动学习，在与 AI 协同除错与重构中摸清工程脉络。</sub> </p> </td> <td width="48%" valign="top"> <p> <b>🌱 Currently Grinding / 正在深耕领域</b><br/><br/> <img src="https://img.shields.io/badge/TypeScript_Basics-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React_Native_%26_Expo-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Database_Concepts-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="Database" /><br/> <sub>向下扎根语言核心语法、跨端移动界面开发与数据库底层逻辑。</sub> </p> </td> </tr> </table>
+<!-- 2x2 Bento 对称式网格布局：解决左右高度失衡、文字墙拥挤与代码块缩进丢失问题 --> <table width="100%"> <tr> <td width="52%" valign="top"> <p> <img src="https://img.shields.io/badge/EN-English_Bio-6366f1?style=flat-square" alt="EN" /><br/> Hi there! I'm <b>bbylw</b> — a coding beginner proudly embracing the <b>AI-Native</b> era from day one. Skipping endless tutorial hell, I leap straight into creation via <b>Vibe Coding</b>: treating AI as my 24/7 pair-programming architect to ship tangible projects first, then reverse-engineering the computer science fundamentals along the way. Every bug squashed and prompt refined is my stepping stone from <code>0</code> to <code>1</code>. </p> <p> <img src="https://img.shields.io/badge/ZH-中文自述-8b5cf6?style=flat-square" alt="ZH" /><br/> 大家好！我是 <b>bbylw</b>，一名生于 AI 时代的编程小白，也是纯粹的 <b>Vibe Coding</b> 实战派。相比于按部就班死磕枯燥语法，我更倾向于以“创造者”视角直接切入实战——借力 AI 将脑海中的灵感快速转化为可运行项目，并在高频协作与追问中，反向拆解底层语法、问题排查与多技术栈协同逻辑，在每一次构建与重构中完成从“跑通代码”到“理解原理”的进化。 </p> </td> <td width="48%" valign="top"> <p> <img src="https://img.shields.io/badge/TS-bbylw.profile.ts-0ea5e9?style=flat-square&logo=typescript&logoColor=white" alt="TS Profile" /> </p> <pre lang="typescript"><code>const bbylw = { id: "bbylw", status: "AI-Native Beginner / 编程小白 🌱", paradigm: "Vibe Coding + AI Pair Architect", learningLoop: \[ "01. Spark Idea & Vibe Code Prototype", "02. Break Things & Debug with AI", "03. Reverse-Engineer Fundamentals", "04. Refactor & Level Up Daily" \], decoding: \[ "TypeScript & JavaScript Core", "React Native & Expo Cross-Platform", "SQL & NoSQL Database Logic" \], motto: "Start with the vibe, master the code. 🚀" } as const;</code></pre> </td> </tr> <tr> <td width="52%" valign="top"> <p> <b>💡 Core Vibe / 核心探索方向</b><br/><br/> <img src="https://img.shields.io/badge/Vibe_Coding-6366f1?style=flat-square" alt="Vibe Coding" /> <img src="https://img.shields.io/badge/Learning_by_Building-8b5cf6?style=flat-square" alt="Learning by Building" /> <img src="https://img.shields.io/badge/AI_Debugging-0ea5e9?style=flat-square" alt="AI Debugging" /> <img src="https://img.shields.io/badge/Tech_Orchestration-10b981?style=flat-square" alt="Tech Orchestration" /><br/> <sub>以真实项目驱动学习，在与 AI 协同除错与重构中摸清工程脉络。</sub> </p> </td> <td width="48%" valign="top"> <p> <b>🌱 Currently Grinding / 正在深耕领域</b><br/><br/> <img src="https://img.shields.io/badge/TypeScript_Basics-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React_Native\_%26_Expo-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Database_Concepts-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="Database" /><br/> <sub>向下扎根语言核心语法、跨端移动界面开发与数据库底层逻辑。</sub> </p> </td> </tr> </table>
 
 <br/>
 
-⚡ Philosophy & Workflow / 我的探索与进化范式
+## ⚡ Philosophy & Workflow / 我的探索与进化范式
 
 <table width="100%"> <tr> <td width="33%" valign="top" align="center"> <h4>✨ Vibe Coding 破局</h4> <p><b>From Idea to Reality</b><br/>不因“新手”身份自我设限。凭借直觉、审美与产品构想，通过 <b>Vibe Coding</b> 跨越传统编程陡峭的初期门槛，直接将灵感落地为可交互的真实项目。</p> </td> <td width="33%" valign="top" align="center"> <h4>🤖 逆向拆解式学习</h4> <p><b>AI as a 24/7 Mentor</b><br/>不止步于复制粘贴。把每一次报错与每一段生成的代码当作教材，向 AI 追问背后的上下文与设计逻辑，实现从“让程序跑起来”到“搞懂为什么能跑”的闭环。</p> </td> <td width="33%" valign="top" align="center"> <h4>🧩 拼齐技术全景图</h4> <p><b>Connecting the Dots</b><br/>在真实项目的打磨中逐步向下扎根，点亮 <b>TypeScript 基础</b>、<b>React Native</b> 与 <b>数据库概念</b>，一步步摸清前端界面、状态流转与底层数据协同运作的脉络。</p> </td> </tr> </table>
 
 <br/>
 
-🛠️ Tech Stack Exploring / 接触与探索中的工具栈
+## 🛠️ Tech Stack Exploring / 接触与探索中的工具栈
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 
 <br/>
 
-📊 GitHub Analytics / 学习与代码足迹
+## 📊 GitHub Analytics / 学习与代码足迹
 
 <div align="center">
 
